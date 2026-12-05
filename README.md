@@ -36,4 +36,4 @@ The backend reads `backend/data/service-usage.json`. Set `DATA_FILE` or `PORT` t
 Last 7 days vs the 7 before. A service is flagged if its error rate is 1.5x higher (and at least 0.5 points up) or its p95 is 1.3x higher (and at least 30 ms up). Whole weeks are compared because weekends are much quieter. p95 is averaged weighted by requests, which is an approximation.
 
 ## What I'd change
-Confirm the Oct 19 row with the data owner instead of dropping it, and add a proper chart per service.
+Confirm the Oct 19 row with the data owner instead of dropping it, give the trend lines a shared scale, add a proper chart per service, and add a one-command start.
